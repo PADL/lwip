@@ -54,9 +54,9 @@
 #define MEM_ALIGNMENT               4
 #define MEM_SIZE                    16384
 #define MEMP_NUM_PBUF               16
-#define MEMP_NUM_UDP_PCB            4
-#define MEMP_NUM_TCP_PCB            5
-#define MEMP_NUM_TCP_PCB_LISTEN     8
+#define MEMP_NUM_UDP_PCB            8
+#define MEMP_NUM_TCP_PCB            1
+#define MEMP_NUM_TCP_PCB_LISTEN     1
 #define MEMP_NUM_TCP_SEG            16
 #define MEMP_NUM_REASSDATA          5   // Ensure that MEMP_NUM_REASSDATA < IP_REASS_MAX_PBUFS
 #define MEMP_NUM_RAW_PCB            6
